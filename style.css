@@ -1,0 +1,81 @@
+*{
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    text-align:center;
+}
+
+h1{
+    font-size:40px;
+    margin:20px;
+    color:#222;
+}
+
+.table{
+    display:grid;
+    grid-template-columns:repeat(18,70px);
+    grid-auto-rows:90px;
+    gap:5px;
+    justify-content:center;
+}
+
+.element{
+    border:2px solid #333;
+    border-radius:8px;
+    padding:5px;
+    background:white;
+}
+
+.element span{
+    display:block;
+    text-align:left;
+    font-size:12px;
+}
+
+.element h2{
+    margin:5px;
+    font-size:25px;
+}
+
+.element p{
+    margin:0;
+    font-size:11px;
+}
+
+.empty{
+    visibility:hidden;
+}
+
+
+/* Colors */
+
+.alkali{
+    background:#ffb3b3;
+}
+
+.alkaline{
+    background:#ffd699;
+}
+
+.metal{
+    background:#b3d9ff;
+}
+
+.metalloid{
+    background:#ccffcc;
+}
+
+.nonmetal{
+    background:#ffff99;
+}
+
+.halogen{
+    background:#ffccff;
+}
+
+.noble{
+    background:#ccccff;
+}
